@@ -11,7 +11,7 @@ Director-level growth and marketing leader who builds AI-powered marketing syste
 
 ## Featured projects
 
-- **SOMOS**: co-building a B2B SaaS/CRM platform connecting Hispanic insurance agents in the US with lead generation, built on a Make.com to GoHighLevel to WhatsApp pipeline.
+- **SOMOS**: co-building a B2B SaaS/CRM platform connecting Hispanic insurance agents in the US with lead generation.
 - **YouHealth**: built Meta Ads performance analysis and go-to-market strategy work as anchor client on a B2B healthcare connector platform.
 - **Passion Spirits**: own lifecycle and CRM strategy (Klaviyo, Mailchimp) driving 36% of total company revenue at 4x ROAS, for a national US DTC wine and spirits platform.
 
