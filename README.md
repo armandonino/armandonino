@@ -23,5 +23,4 @@ Claude (Anthropic API) · Make.com · N8N · Lovable · Klaviyo · Mailchimp · 
 
 - Website: [armandonino.com](https://armandonino.com/)
 - LinkedIn: [linkedin.com/in/armando-ado-nino](https://www.linkedin.com/in/armando-ado-nino/)
-- ALTIUS: [altiusagency.lovable.app](https://altiusagency.lovable.app/)
 - Based in Tallinn, Estonia
