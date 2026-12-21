@@ -17,7 +17,14 @@ Director-level growth and marketing leader who builds AI-powered marketing syste
 
 ## Tech stack
 
-Claude (Anthropic API) · Make.com · N8N · Lovable · Klaviyo · Mailchimp · HubSpot · GoHighLevel · ManyChat · Meta Ads · Google Ads · GA4 · Semrush · Monday.com · Slack · Jira · Canva · Notion
+Marketing & Growth
+Meta Ads Manager · Google Ads · Programmatic DSPs · Klaviyo · Mailchimp · HubSpot · GA4 · Semrush
+
+AI & Automation
+Anthropic API (Claude) ·  OpenAI (ChatGPT) · Google Gemini · Perplexity · Kimi AI · Make.com · n8n · ManyChat · GoHighLevel · Lovable · Clay
+
+Project & Collaboration
+Notion · Monday.com · Jira · Slack · Canva · Midjourney · Runway · GitHub · Higgsfield 
 
 ## Connect
 
