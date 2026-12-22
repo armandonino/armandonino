@@ -17,14 +17,14 @@ Director-level growth and marketing leader who builds AI-powered marketing syste
 
 ## Tech stack
 
-Marketing & Growth
-Meta Ads Manager · Google Ads · Programmatic DSPs · Klaviyo · Mailchimp · HubSpot · GA4 · Semrush
+Marketing & Growth:
+Meta Ads Manager · Google Ads · Programmatic DSPs · Klaviyo · Mailchimp · HubSpot · GA4 · Semrush · Clay
 
-AI & Automation
+AI & Automation:
 Anthropic API (Claude) ·  OpenAI (ChatGPT) · Google Gemini · Perplexity · Kimi AI · Make.com · n8n · ManyChat · GoHighLevel · Lovable · Clay
 
-Project & Collaboration
-Notion · Monday.com · Jira · Slack · Canva · Midjourney · Runway · GitHub · Higgsfield 
+Project & Collaboration:
+Notion · Monday.com · Jira · Slack · Canva · Midjourney · Runway · GitHub · Higgsfield · Meta Muse
 
 ## Connect
 
